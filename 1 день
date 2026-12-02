@@ -171,3 +171,6 @@ print(b)
 print(a)
 p = 5555
 print(p)
+print(b)
+print(t)
+print(bn)
