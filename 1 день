@@ -180,3 +180,5 @@ print(a)
 a = b
 print(a)
 print(t)
+e = 'fffff'
+print(e)
