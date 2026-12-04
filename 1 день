@@ -177,3 +177,6 @@ print(bn)
 зкште(ф)
 print(t)
 print(a)
+a = b
+print(a)
+print(t)
