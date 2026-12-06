@@ -187,3 +187,6 @@ print(a)
 print(t)
 print(e)
 print(y)
+print(o)
+o = ';fflfkff;'
+print(o)
