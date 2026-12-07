@@ -190,3 +190,6 @@ print(y)
 print(o)
 o = ';fflfkff;'
 print(o)
+g = 'g.glgglg'
+print(g)
+print(a)
