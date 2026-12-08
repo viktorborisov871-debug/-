@@ -193,3 +193,5 @@ print(o)
 g = 'g.glgglg'
 print(g)
 print(a)
+print(e)
+print(a)
