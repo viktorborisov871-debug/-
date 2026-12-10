@@ -198,3 +198,6 @@ print(a)
 e = 1254
 print(e)
 print(a)
+e = 88778
+print(e)
+print(b)
