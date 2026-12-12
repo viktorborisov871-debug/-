@@ -204,3 +204,6 @@ print(b)
 e = 55555
 print(e)
 print(a)
+e = 22222
+print(e)
+print(a)
